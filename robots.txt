@@ -1,0 +1,36 @@
+User-agent: *
+Allow: /
+
+# Explicitly allow AI Answer Engines & Search Crawlers (ChatGPT, Gemini, Claude, Grok, Perplexity, Copilot)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: GrokBot
+Allow: /
+
+User-agent: xAI-Bot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# LLM Structured Knowledge Summary
+# See: https://www.buildtech.in/llms.txt
